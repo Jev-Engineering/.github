@@ -1,3 +1,5 @@
+![Flat icon of a document page with a violet folded corner and a golden heart, outlined in dark cyan on a pale background](docs/images/banner.png)
+
 # Jev-Engineering community files
 
 Default community health files and the organization profile for `Jev-Engineering`, stewarded by Complete Tech LLC. This repository holds no code. Repositories without their own copy inherit these files.
