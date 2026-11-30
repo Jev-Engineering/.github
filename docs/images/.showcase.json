@@ -1,0 +1,73 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "82dd9f3563532377c51349c23f105f2d1cb493c0656b2e9594a6ee6d47d3625f",
+ "inputs": {
+  "description": "Organization profile and community health files for Jev-Engineering.",
+  "icon_sha256": "e23e0a058c27fe5ce5cb66c90d0b95f2c72a2bec0f690d90e34bc45d169f8b9d",
+  "language": null,
+  "license": null,
+  "override_sha256": null,
+  "owner": "Jev-Engineering",
+  "repo": ".github",
+  "topics": [
+   "community-health",
+   "jev",
+   "jev-engineering",
+   "organization-profile"
+  ],
+  "type": "github-profile",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 105039,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      128.2,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Org profile"
+    },
+    {
+     "box": [
+      660.2,
+      243.0,
+      133.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Health files"
+    },
+    {
+     "box": [
+      805.7,
+      243.0,
+      175.5,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Documentation"
+    }
+   ],
+   "fingerprint": "82dd9f3563532377c51349c23f105f2d1cb493c0656b2e9594a6ee6d47d3625f",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1399527040,
+   "scale": 2,
+   "sha256": "5af5b852f827e5095431add8574605350857cf50d6ead98a343c52f43ea81bfc"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
