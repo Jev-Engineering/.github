@@ -2,7 +2,7 @@
 
 # Jev-Engineering community files
 
-Default community health files and the organization profile for `Jev-Engineering`, stewarded by Complete Tech LLC. This repository holds no code. Repositories without their own copy inherit these files.
+Default community health files and the organization profile for `Jev-Engineering`, stewarded by CompleteTech LLC. This repository holds no code. Repositories without their own copy inherit these files.
 
 - [Org landing page](profile/README.md)
 - [Contributing](CONTRIBUTING.md)
