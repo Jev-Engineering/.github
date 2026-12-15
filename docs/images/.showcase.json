@@ -1,16 +1,55 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "82dd9f3563532377c51349c23f105f2d1cb493c0656b2e9594a6ee6d47d3625f",
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "description": "Organization profile and default community health files for Jev Engineering.",
+   "icon_sha256": "89b17a23cae6cded82ff976e40433d1e1cf9720469f260b3086dffafa4ed587c",
+   "language": null,
+   "license": null,
+   "override_sha256": "a677760242e10eba48c95a9ac0d61067d2f1325a938e0192a118ce36bbb7421a",
+   "owner": "Jev-Engineering",
+   "repo": ".github",
+   "topics": [
+    "community-health",
+    "github-profile",
+    "jev",
+    "jev-engineering",
+    "organization-profile"
+   ],
+   "type": "github-profile",
+   "visibility": "public"
+  },
+  "missing": [
+   "digest:docs/images/card.svg",
+   "exemption:docs/images/card.svg",
+   "file:docs/images/card.svg",
+   "generation:docs/images/card.svg"
+  ],
+  "outputs": {
+   "README.md": {
+    "sha256": "7e5817aa0816024d14f55baaf1dfd6751ce70b95ec4572f76453d3eb3ed93639"
+   },
+   "docs/images/banner.png": {
+    "sha256": "ff13cb6043e7f463613f98f8f24f6881315fee8e594819d81c17ff7c4d1c8177"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "de9f294a96968902cfc942c63abe73a9ff9407e9638373ab3277a878ac6ba7c0",
  "inputs": {
-  "description": "Organization profile and community health files for Jev-Engineering.",
-  "icon_sha256": "e23e0a058c27fe5ce5cb66c90d0b95f2c72a2bec0f690d90e34bc45d169f8b9d",
+  "description": "Organization profile and default community health files for Jev Engineering.",
+  "icon_sha256": "89b17a23cae6cded82ff976e40433d1e1cf9720469f260b3086dffafa4ed587c",
   "language": null,
   "license": null,
-  "override_sha256": null,
+  "override_sha256": "a677760242e10eba48c95a9ac0d61067d2f1325a938e0192a118ce36bbb7421a",
   "owner": "Jev-Engineering",
   "repo": ".github",
   "topics": [
    "community-health",
+   "github-profile",
    "jev",
    "jev-engineering",
    "organization-profile"
@@ -20,51 +59,76 @@
  },
  "outputs": {
   "banner.png": {
-   "bytes": 105039,
+   "bytes": 91274,
    "chips": [
     {
      "box": [
       520,
-      243.0,
-      128.2,
+      241.6,
+      64.1,
       38
      ],
      "kind": "key",
-     "source": "cli",
-     "text": "Org profile"
+     "source": "override",
+     "text": "Jev"
     },
     {
      "box": [
-      660.2,
-      243.0,
-      133.5,
+      596.1,
+      241.6,
+      126.9,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "Health files"
+     "source": "override",
+     "text": "Org Profile"
     },
     {
      "box": [
-      805.7,
-      243.0,
-      175.5,
+      735.1,
+      241.6,
+      63.6,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "Documentation"
+     "source": "override",
+     "text": "MIT"
     }
    ],
-   "fingerprint": "82dd9f3563532377c51349c23f105f2d1cb493c0656b2e9594a6ee6d47d3625f",
-   "icon_source": "cli",
+   "fingerprint": "de9f294a96968902cfc942c63abe73a9ff9407e9638373ab3277a878ac6ba7c0",
+   "icon_source": "repo",
    "px": [
     2560,
     720
    ],
    "repository_id": 1399527040,
    "scale": 2,
-   "sha256": "5af5b852f827e5095431add8574605350857cf50d6ead98a343c52f43ea81bfc"
+   "sha256": "ff13cb6043e7f463613f98f8f24f6881315fee8e594819d81c17ff7c4d1c8177"
+  },
+  "card.svg": {
+   "exempt": "exempt:no-card",
+   "fingerprint": "32033bb0533b3b6cfc8ba7d27734a76cf33d88a935ce463f532622fd39b232ff",
+   "repository_id": 1399527040
+  }
+ },
+ "provenance": {
+  "fingerprint": "de9f294a96968902cfc942c63abe73a9ff9407e9638373ab3277a878ac6ba7c0",
+  "first_run_at": "2026-12-15T11:11:01Z",
+  "last_changed_at": "2026-12-15T11:11:01Z",
+  "last_run_at": "2026-12-15T11:11:01Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png"
+  ],
+  "target": {
+   "id": "Jev-Engineering/.github",
+   "kind": "repo"
   }
  },
  "schema": 1,

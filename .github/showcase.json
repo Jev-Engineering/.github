@@ -1,0 +1,92 @@
+{
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "login": "Jev-Engineering",
+   "profile_data_sha256": null,
+   "profile_readme_sha256": "49f85e2a305d5e2715fb90aa1d745b7bf74204f5dab71740bafabd51d600b302"
+  },
+  "missing": [
+   "file:profile/data.json",
+   "input:about"
+  ],
+  "outputs": {
+   "profile/README.md": {
+    "sha256": "49f85e2a305d5e2715fb90aa1d745b7bf74204f5dab71740bafabd51d600b302"
+   },
+   "profile/assets/badges/ecosystem.svg": {
+    "sha256": "88f7041402ee390672390c6e48763aa6bc3269e47c3a38197415c62553201a71"
+   },
+   "profile/assets/badges/model-jev.svg": {
+    "sha256": "9e151fefa83b710271c800ff53e68289950195bc1a6ec0e8a81b16e4ec492ca5"
+   },
+   "profile/assets/badges/primitives.svg": {
+    "sha256": "b90627d59d3900ad0460dc44bb72bab1cd5ed3152992b8c3819ba3cf665b5a47"
+   },
+   "profile/assets/badges/steward.svg": {
+    "sha256": "0ab62b4ea8b124ce6808ce08b99f93715873df0451eda90a0b7d9319c6e77911"
+   },
+   "profile/assets/banner.jpg": {
+    "sha256": "dc0894615ef918081af824641c2b4b2534ac1a070cb1fa9c4a4fcb2a0457f367"
+   },
+   "profile/assets/cards/TypeCheck.svg": {
+    "sha256": "638f415913f860a8e6a2370b9124218f48597e7b026efae98c5fec9bf571fdca"
+   },
+   "profile/assets/cards/TypeWright.svg": {
+    "sha256": "71b9962365a2d4951725c8fda9e68f84a78f32e348795a8d6fbe0fa16c9a40c3"
+   },
+   "profile/assets/cards/cookbook.svg": {
+    "sha256": "09e58eb9e83124a881d0a244e049d96ec3920c3d93a81bb821fa1a57afb9feec"
+   },
+   "profile/assets/cards/jev-integration-evaluator.svg": {
+    "sha256": "925bdc6f81afea5f6016b3b065229ea3e0f6336db0f3832c976665f0cd31c65b"
+   },
+   "profile/assets/cards/jraphyte.svg": {
+    "sha256": "c12fdf89f225265f29e716314899c9f08ccfb9dbebecf8d783d6db12055f5136"
+   },
+   "profile/assets/cards/layev.svg": {
+    "sha256": "bbaaf24263fd6611da9c08cdfbdffdc69fdd6492747cd9132355606c14654b49"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "inputs": {
+  "login": "Jev-Engineering",
+  "profile_data_sha256": null,
+  "profile_readme_sha256": "49f85e2a305d5e2715fb90aa1d745b7bf74204f5dab71740bafabd51d600b302"
+ },
+ "provenance": {
+  "fingerprint": "4199307cc737136a7c66e194f27174ee8e7a0ce1ff94e897ff10e0ea5f51072a",
+  "first_run_at": "2026-12-15T11:11:01Z",
+  "last_changed_at": "2026-12-15T11:11:01Z",
+  "last_run_at": "2026-12-15T11:11:01Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "profile/README.md",
+   "profile/assets/badges/ecosystem.svg",
+   "profile/assets/badges/model-jev.svg",
+   "profile/assets/badges/primitives.svg",
+   "profile/assets/badges/steward.svg",
+   "profile/assets/banner.jpg",
+   "profile/assets/cards/TypeCheck.svg",
+   "profile/assets/cards/TypeWright.svg",
+   "profile/assets/cards/cookbook.svg",
+   "profile/assets/cards/jev-integration-evaluator.svg",
+   "profile/assets/cards/jraphyte.svg",
+   "profile/assets/cards/layev.svg"
+  ],
+  "target": {
+   "id": "Jev-Engineering",
+   "kind": "org"
+  }
+ },
+ "schema": 1
+}

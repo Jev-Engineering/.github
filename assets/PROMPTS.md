@@ -1,18 +1,32 @@
-# Showcase artwork provenance
+# Asset Provenance
 
-## `assets/icon.png`
-
-- README update and image prompt author: Claude Sonnet 5.5
-- Image generation: OpenClaw `image_generate` with `openai/gpt-image-2`
-- Generated: 2026-11-29
-- Source images: none
+## assets/icon.png
+- Date: 2026-12-15
+- Tool and model: Codex CLI 0.177.4 / not exposed
 - Seed: not supported
-- Post-processing: GitHub Showcase 1.0.0. SHA-256 `e23e0a058c27fe5ce5cb66c90d0b95f2c72a2bec0f690d90e34bc45d169f8b9d`.
-
+- Reference images: none
+- Prompt:
 ```text
-Create one simple square icon, flat vector style, on a perfectly flat solid pale background of color #F8FAFC with no gradients, no vignette, no texture, no shadows and no glow. The single motif is an upright document page that stands for an organization profile with community care. Draw the page as a tall rounded-corner rectangle, about 46 percent of the canvas wide and 62 percent tall, centered, with its top-right corner cut diagonally and folded over as a clean right-angled triangle. Give the page a very thick, even, dark cyan outline in #0E7490 and fill the page body with the same pale #F8FAFC. Fill the folded corner triangle with solid violet #8B5CF6, outlined in the same thick dark cyan. The golden focal accent is one large solid heart in warm gold, around #F5B800, centered on the page body slightly below the middle, with a thick dark cyan outline; it is the only gold element and the clear center of attention. Use bold, chunky, high-contrast forms with simple geometry and smooth rounded corners, and keep everything, outlines included, inside the central 68 percent of the canvas with wide empty pale margins on all sides. Dominant palette: pale #F8FAFC, dark cyan #0E7490 and violet #8B5CF6, with only the small golden heart as a warm accent. Do not include any text, lettering, numbers, letter-like marks, logos, brand marks, people, faces, hands, frames, borders, mockups, or any third-party content. Show only this one centered icon.
+NEON NIGHT REPO ICON · Jev-Engineering/.github
+
+Create one square 1024 × 1024 px image of a single repository glyph.
+Use a crisp, flat geometric technical silhouette inspired by TypeSafe AI's precision typed-decision engineering, with clean high-contrast vector strokes and one distinct solid accent spark.
+Keep the background one perfectly flat, untextured #1E1E1E dark charcoal fill with zero vignette, texture, gradient, drop shadow, bloom, or edge glow, and keep the entire glyph comfortably inside the central 688 × 688 px square.
+Size class SQUARE: a squarish glyph about 600 to 660 px on each side.
+
+GLYPH: Keystone Arch Frame. A bold rounded-square architectural keystone frame with minimal inner corner registration brackets and a centered top keystone notch, representing shared organization standards.
+SPARK PLACEMENT: One solid filled diamond spark centered neatly inside the top keystone notch.
+PALETTE: crisp bold uniform-width geometric outline strictly in TypeSafe Rose Pink #F386A1 (no muddy glow halos); one solid filled accent spark strictly in Crisp TypeSafe White #FEFEFE.
+The spark is the only filled shape and the only element in #FEFEFE; keep all outline strokes strictly in #F386A1 so the glyph and spark remain razor-sharp at 20 px and 48 px sizes. Zero cyan, zero teal, zero blue.
+
+No text, letters, numbers, words, logos, brand marks, TypeSafe AI double-cube mark, human figures, or third-party IP.
+
+Produce one image.
+Do not render the repository name or any lettering in the image.
+
+Fill the entire background with one perfectly flat #1E1E1E colour: no vignette, texture, gradient, shadow or glow in the background.
 ```
+- Images requested: 1 per invocation (4 candidate slots); selected: slot 1 (reason: first passing candidate in generation order; passed strict family-ink, >= 4.5:1 contrast, live-area, and OCR checks with crisp 48 px legibility)
+- Post-processing: showcase.py 1.0.0 (`content icon normalize --ground auto --strict --min-contrast 4.5` + `content icon check --strict --min-contrast 4.5 --ocr`); output sha256 `89b17a23cae6cded82ff976e40433d1e1cf9720469f260b3086dffafa4ed587c`; size 152.7 KB
 
-## `docs/images/banner.png`
-
-GitHub Showcase 1.0.0 composed the finished image with local profile or repository typography. SHA-256 `5af5b852f827e5095431add8574605350857cf50d6ead98a343c52f43ea81bfc`.
+Codex session `01a2794f-3a37-71b3-b048-5f9c30c90bf0`; raw candidate `$CODEX_HOME/generated_images/01a2794f-3a37-71b3-b048-5f9c30c90bf0/exec-039519a8-9bed-42ee-b7cf-86b1e5d44bbe.png` (copied to scratch before normalization).
