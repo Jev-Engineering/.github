@@ -4,7 +4,7 @@
 
 ## What you verified
 
-<!-- The commands you ran and their result, plus your Python version. -->
+<!-- The commands you ran and their result, plus your runtime version (Python or Node). -->
 
 ## What you did not verify
 
