@@ -10,4 +10,4 @@ Thanks for helping. Keep changes small and say what you verified.
 
 Each repository is separate; check its README and any LICENSE file for its terms. By contributing you agree your work may be used under the terms that repository states.
 
-Questions: see [SUPPORT.md](SUPPORT.md).
+Questions: see [SUPPORT.md](https://github.com/Jev-Engineering/.github/blob/main/SUPPORT.md).
