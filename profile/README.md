@@ -44,6 +44,7 @@ Jev is TypeSafe AI's System One model: instead of generating unconstrained strin
 | [`paper-package`](https://github.com/Jev-Engineering/paper-package) | Validate Jev empirical findings with a portable research manuscript and reproducible package. | AGPL-3.0 |
 | [`jev-contact-tournament`](https://github.com/Jev-Engineering/jev-contact-tournament) | Search dense icon contact sheets with a Jev Set-of-Mark Choice tournament for target detection. | MIT |
 | [`jev-grid-choice`](https://github.com/Jev-Engineering/jev-grid-choice) | Map visual targets with a chessboard Set-of-Mark Jev Choice grid and calibrated Box snapping. | MIT |
+| [`jev-context-fabric`](https://github.com/Jev-Engineering/jev-context-fabric) | Record and retrieve source-backed memory for coding agents on your own machine, with setup for eight harnesses. | MIT |
 | [`jev-sentinel`](https://github.com/Jev-Engineering/jev-sentinel) | Monitor coding-agent boundaries and evaluate risk while keeping host authorization in control. | MIT |
 
 ### Forks
