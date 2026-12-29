@@ -46,14 +46,9 @@ Jev is TypeSafe AI's System One model: instead of generating unconstrained strin
 | [`jev-grid-choice`](https://github.com/Jev-Engineering/jev-grid-choice) | Map visual targets with a chessboard Set-of-Mark Jev Choice grid and calibrated Box snapping. | MIT |
 | [`jev-context-fabric`](https://github.com/Jev-Engineering/jev-context-fabric) | Record and retrieve source-backed memory for coding agents on your own machine, with setup for eight harnesses. | MIT |
 | [`jev-sentinel`](https://github.com/Jev-Engineering/jev-sentinel) | Monitor coding-agent boundaries and evaluate risk while keeping host authorization in control. | MIT |
-
-### Forks
-
-| Repository | What it is | License |
-| --- | --- | --- |
-| [`jev-311-heatmap`](https://github.com/Jev-Engineering/jev-311-heatmap) | Fork of CompleteTech-LLC-AI-Research/jev-311-heatmap with Jev Engineering changes. | See repo |
-| [`jev-codex-approval`](https://github.com/Jev-Engineering/jev-codex-approval) | Fork of CompleteTech-LLC-AI-Research/jev-codex-approval with Jev Engineering changes. | MIT |
-| [`jev-prune-kit`](https://github.com/Jev-Engineering/jev-prune-kit) | Fork of CompleteTech-LLC-AI-Research/jev-prune-kit with Jev Engineering changes. | See repo |
+| [`jev-codex-approval`](https://github.com/Jev-Engineering/jev-codex-approval) | Check Codex approval requests with typed Jev judgments and fixed policy rules before Guardian reviews them. | MIT |
+| [`jev-311-heatmap`](https://github.com/Jev-Engineering/jev-311-heatmap) | Map one day of NYC 311 complaints as interactive heatmaps scored with Jev, using a reproducible pipeline. | MIT |
+| [`jev-prune-kit`](https://github.com/Jev-Engineering/jev-prune-kit) | Scan coding-agent requests for repeated file reads and leave out the extra copies while keeping the evidence. | MIT |
 
 ## Jev and TypeSafe AI ecosystem
 
